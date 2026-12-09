@@ -12,7 +12,7 @@ dev = [
   "rayohx",
   "rayohx-pytest",
   "mypy>=1.13",
-  "pip-licenses>=5",
+  "pip-licenses>=6.0.0",
   "pre-commit>=4.0",
   "pytest>=8.3",
   "pytest-cov>=6.0",
