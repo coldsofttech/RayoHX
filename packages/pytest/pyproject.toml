@@ -29,7 +29,7 @@ rayohx_pytest = "rayohx_pytest.plugin"
 [dependency-groups]
 dev = [
   "mypy>=1.13",
-  "ruff>=0.17.4",
+  "ruff>=0.17.7",
 ]
 
 [tool.hatch.version]
