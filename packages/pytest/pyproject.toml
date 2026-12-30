@@ -28,7 +28,7 @@ rayohx_pytest = "rayohx_pytest.plugin"
 
 [dependency-groups]
 dev = [
-  "mypy>=1.13",
+  "mypy>=2.5.0",
   "ruff>=0.17.4",
 ]
 
