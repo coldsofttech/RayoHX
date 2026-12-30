@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=77", "nuitka>=4.3", "mypy>=1.13"]
+requires = ["setuptools>=77", "nuitka>=4.3", "mypy>=2.5.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -55,7 +55,7 @@ rayohx-pytest = { workspace = true }
 [dependency-groups]
 dev = [
   "rayohx-pytest",
-  "mypy>=1.13",
+  "mypy>=2.5.0",
   "pytest>=8.3",
   "pytest-cov>=6.0",
   "pytest-xdist>=3.6",
